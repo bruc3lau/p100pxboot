@@ -1,0 +1,8 @@
+setup.py
+sitecustomize.py
+p100pxboot/__init__.py
+p100pxboot/_boot.py
+p100pxboot.egg-info/PKG-INFO
+p100pxboot.egg-info/SOURCES.txt
+p100pxboot.egg-info/dependency_links.txt
+p100pxboot.egg-info/top_level.txt
